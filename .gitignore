@@ -1,0 +1,15 @@
+node_modules/
+out/
+dist/
+.env
+.env.*
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
